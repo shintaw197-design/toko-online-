@@ -36,12 +36,6 @@ header {
     gap: 28px;
 }
 
-.navbar a {
-    text-decoration: none;
-    color: #493323;
-    font-size: 13px;
-}
-
 .navbar ul a:hover {
     color: #b47a4e;
 }
