@@ -21,12 +21,6 @@ header {
     z-index: 100;
 }
 
-.navbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
 .navbar h2, footer h2 {
     font-family: 'Playfair Display', serif;
     color: #684832;
